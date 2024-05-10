@@ -9,4 +9,4 @@
 
 **Useful Documentations**
 
-- [Self-hosting](https://github.com/fable-community/packs/wiki/Self-hosting)
+- [Self-hosting](https://github.com/fable-community/packs/wiki/Self%E2%80%90hosting)
