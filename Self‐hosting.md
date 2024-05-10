@@ -17,3 +17,16 @@ Our team does not provide support about self-hosting and won't help you setup se
 * `API_ENDPOINT` is your Fable bot interactions url plus /api at the end (eg https://fable.deno.dev/api) (required)
 * `DISCORD_CLIENT_ID` is your discord app client id (required)
 * `DISCORD_CLIENT_SECRET` is your discord app client secret  (required)
+
+<br clear="right">
+
+### Enable Discord logging
+
+<img align="right" width="300" src="https://github.com/fable-community/packs/assets/52022280/62f20577-126a-4ea8-a313-9aace06ab6cf"/>
+
+1. Go to the dev portal 
+2. Go to OAuth tab on your app
+3. Find `Redirects`
+4. Add `https://deno_id.deno.dev/callback` (replace deno_id with your packs deno id)
+5. Click save
+
