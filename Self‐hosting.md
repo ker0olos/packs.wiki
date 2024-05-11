@@ -1,4 +1,5 @@
-Our team does not provide support about self-hosting and won't help you setup self-hosted instances, asking for help in the discord server will only result in you getting muted.
+Our team does not provide support about self-hosting and won't help you setup self-hosted instances, asking for help in the discord server is only allowed if you find an issue or something missing from this wiki, please read carefully.
+
 
 <img align="right" width="300" src="https://github.com/ker0olos/fable/assets/52022280/99e26159-b345-4f39-877d-d65a599e64c9"/>
 <img align="right" width="300" src="https://github.com/ker0olos/fable/assets/52022280/0da2f17b-9eb0-4883-8d66-a24707f6ac3a"/>
